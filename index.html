@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Africa 🌍</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- MENU INIZIALE -->
+    <div class="quiz-container" id="startScreen">
+
+        <h1>🌍 Quiz Africa</h1>
+
+        <p class="welcome">
+            Metti alla prova le tue conoscenze sull'Africa!
+        </p>
+
+        <div class="info-box">
+            <p>❓ 30 domande</p>
+            <p>⭐ 60 punti disponibili</p>
+            <p>🟢 Facile → 🔴 Esperto</p>
+        </div>
+
+        <button id="startButton" onclick="startQuiz()">
+            ▶️ INIZIA QUIZ
+        </button>
+
+    </div><div class="timer">
+    ⏱️ <span id="timer">15</span>
+</div><div id="progress">Domanda 1 / 30</div>
+
+<div class="progress-bar">
+    <div id="progressFill"></div>
+</div>
+
+<div class="timer">
+    ⏱️ <span id="timer">15</span>
+</div>
+
+
+    <!-- QUIZ -->
+    <div class="quiz-container" id="quizScreen">
+
+        <h1>🌍 Quiz Africa</h1>
+
+        <div id="progress">Domanda 1 / 30</div>
+<div class="progress-bar">
+    <div id="progressFill"></div>
+</div>
+        <div class="score">
+            ⭐ Punteggio: <span id="score">0</span>
+        </div>
+<div class="lives">
+    ❤️ <span id="lives">3</span>
+</div>
+        <h2 id="question">Domanda...</h2>
+
+        <div id="answers"></div>
+
+        <p id="result"></p>
+
+        <button id="nextButton" onclick="nextQuestion()">
+            Prossima domanda ➡️
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
